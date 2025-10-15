@@ -1,0 +1,9 @@
+n wt=18   median 13.33% consumed
+(n het=35  median 17.12% consumed)
+n mut=17  median 1.98% consumed
+
+p =
+
+   1.9188e-05
+
+(p<0.00002) 2-tail Mann Whitney

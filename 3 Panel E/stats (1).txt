@@ -1,0 +1,9 @@
+Number of hunting events
+0-5 minutes p=0.0011 (p<0.01)
+5-10 minutes p=0.0048 (p<0.01)
+10-15 minutes  p=0.867 (ns)
+Length of hunting events
+0-5 minutes p=0.0083 (p<0.01)
+5-10 minutes p=0.06  (ns)
+10-15 minutes  p=0.7043 (ns)
+

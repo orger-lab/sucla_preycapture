@@ -1,0 +1,6 @@
+n wt=18   median 1249 bouts
+n mut=17  median 1359 bouts
+
+p =0.1419
+
+ 2-tail Mann Whitney
